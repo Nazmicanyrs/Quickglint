@@ -23,7 +23,7 @@ VSVersionInfo(
             StringStruct('FileDescription', 'Quickglint - Screenshot & Annotation Tool'),
             StringStruct('FileVersion', '2.1.0.0'),
             StringStruct('InternalName', 'Quickglint'),
-            StringStruct('LegalCopyright', 'Copyright (C) 2027 Nazmican Yaraş (https://github.com/Nazmicanyrs/). All rights reserved.'),
+            StringStruct('LegalCopyright', 'Copyright (C) 2026-2027 Nazmican Yaraş (https://github.com/Nazmicanyrs/). All rights reserved.'),
             StringStruct('OriginalFilename', 'Quickglint.exe'),
             StringStruct('ProductName', 'Quickglint'),
             StringStruct('ProductVersion', '2.1.0.0'),
